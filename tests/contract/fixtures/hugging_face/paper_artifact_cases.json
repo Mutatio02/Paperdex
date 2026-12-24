@@ -1,0 +1,61 @@
+[
+  {
+    "id": "2504.20438",
+    "title": "PixelHacker: Image Inpainting with Structural and Semantic Consistency",
+    "projectPage": "https://hustvl.github.io/PixelHacker",
+    "githubRepo": "https://github.com/hustvl/PixelHacker",
+    "githubRepoAddedBy": "user",
+    "githubStars": 582,
+    "linkedModels": [
+      {
+        "id": "hustvl/PixelHacker",
+        "author": "hustvl",
+        "downloads": 0,
+        "gated": false,
+        "likes": 13,
+        "private": false,
+        "repoType": "model",
+        "lastModified": "2025-05-20T14:52:00.000Z"
+      }
+    ],
+    "linkedDatasets": [],
+    "linkedSpaces": [
+      {
+        "id": "multimodalart/Moebius",
+        "emoji": "🎨",
+        "featured": true,
+        "running": true,
+        "shortDescription": "0.2B lightweight image inpainting, 10B-level quality"
+      }
+    ],
+    "numTotalModels": 1,
+    "numTotalDatasets": 0,
+    "numTotalSpaces": 1
+  },
+  {
+    "id": "2602.20951",
+    "title": "See and Fix the Flaws: Enabling VLMs and Diffusion Models to Comprehend Visual Artifacts via Agentic Data Synthesis",
+    "projectPage": "https://cabbalett.github.io/publications/ArtiAgent/",
+    "githubRepo": "https://github.com/krafton-ai/ArtiAgent",
+    "githubRepoAddedBy": "user",
+    "githubStars": 12,
+    "linkedModels": [],
+    "linkedDatasets": [
+      {
+        "id": "KRAFTON/ArtiBench",
+        "author": "KRAFTON",
+        "downloads": 396,
+        "gated": false,
+        "likes": 4,
+        "private": false,
+        "repoType": "dataset",
+        "lastModified": "2026-02-25T04:34:20.000Z",
+        "isBenchmark": false
+      }
+    ],
+    "linkedSpaces": [],
+    "numTotalModels": 0,
+    "numTotalDatasets": 1,
+    "numTotalSpaces": 0
+  }
+]

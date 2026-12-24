@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paperdex"
+version = "0.1.0"
+description = "Paper-centric research orchestration workspace"
+requires-python = ">=3.12"
+dependencies = [
+  "arxiv>=4.0,<5.0",
+  "fastapi>=0.139,<1.0",
+  "httpx>=0.28,<1.0",
+  "pydantic>=2.13,<3.0",
+  "pydantic-settings>=2.14,<3.0",
+  "tzdata>=2026.1",
+  "uvicorn[standard]>=0.51,<1.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["apps*", "packages*"]
+exclude = ["apps.web*"]
+
+[tool.pytest.ini_options]
+addopts = "-p no:cacheprovider"
+testpaths = ["tests"]

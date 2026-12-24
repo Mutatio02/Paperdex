@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+*.egg-info/
+node_modules/
+.vite/
+dist/
+.env
+runtime/
+~$*
+.DS_Store
+
+# Optional bulk evaluation corpora are not application assets.
+/data/raw/openalex/
+/data/openalex_seed/
+
+# Local credentials, databases, logs and generated deliverables.
+.env.*
+!.env.example
+*.log
+*.sqlite*
+*.db
+/outputs/
+provider-keys.json

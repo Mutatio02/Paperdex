@@ -1,0 +1,27 @@
+{
+  "count": 2,
+  "notes": [
+    {
+      "id": "mXcNq7aDhE",
+      "invitations": ["DBLP.org/-/Record", "DBLP.org/-/Edit"],
+      "content": {
+        "title": {"value": "Federated Residual Low-Rank Adaptation of Large Language Models"},
+        "venue": {"value": "ICLR 2025"},
+        "venueid": {"value": "dblp.org/conf/ICLR/2025"}
+      }
+    },
+    {
+      "id": "e0rQRMUhs7",
+      "invitations": [
+        "ICLR.cc/2025/Conference/-/Submission",
+        "ICLR.cc/2025/Conference/-/Post_Submission"
+      ],
+      "content": {
+        "title": {"value": "Federated Residual Low-Rank Adaptation of Large Language Models"},
+        "venue": {"value": "ICLR 2025 Poster"},
+        "venueid": {"value": "ICLR.cc/2025/Conference"},
+        "primary_area": {"value": "general machine learning"}
+      }
+    }
+  ]
+}
